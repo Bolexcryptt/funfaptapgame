@@ -1,0 +1,254 @@
+/* Reset and body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background: #000;
+}
+
+/* Screens */
+.screen {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    background-size: cover;
+    background-position: center;
+}
+
+.screen.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#homeScreen {
+    background-image: url('homepage.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#gameOverScreen {
+    background: linear-gradient(135deg, #000000 0%, #333333 100%);
+}
+
+/* Background images */
+.screen .background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay for text/buttons */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    text-align: center;
+    z-index: 5;
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    margin-top: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ffcc00;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Select dropdown */
+select {
+    padding: 8px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+/* Home box styling */
+.home-box {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    max-width: 600px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.home-box h1 {
+    font-size: 48px;
+    margin: 0 0 30px 0;
+    color: #ffcc00;
+}
+
+.home-box h3 {
+    font-size: 24px;
+    margin: 20px 0 15px 0;
+}
+
+/* Theme selection */
+.theme-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.theme-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    border: 3px solid transparent;
+    border-radius: 10px;
+    padding: 10px;
+    transition: all 0.2s;
+}
+
+.theme-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.theme-card p {
+    margin: 8px 0 0 0;
+    font-size: 14px;
+}
+
+.theme-card.active {
+    border: 3px solid #ffcc00;
+    transform: scale(1.05);
+}
+
+/* Theme selection images */
+.themes {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.themes img {
+    width: 80px;
+    border-radius: 10px;
+    border: 3px solid transparent;
+    cursor: pointer;
+}
+
+.themes img.selected {
+    border: 3px solid yellow;
+}
+
+#gameScreen {
+    background-size: cover;
+    background-position: center;
+}
+
+/* Game area */
+#gameArea {
+    width: 100%;
+    height: calc(100vh - 80px);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    background-attachment: fixed;
+}
+
+/* Tap items: coin, gift, bomb */
+.item {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s;
+}
+
+.coin {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.bomb {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.gift {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.item:active {
+    transform: scale(1.1);
+}
+
+/* Top bar in game */
+.top-bar {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 0 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    z-index: 10;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lives-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#livesDisplay {
+    display: flex;
+    gap: 8px;
+}
+
+.life-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.topbar {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+    font-size: 18px;
+    color: white;
+    z-index: 10;
+}

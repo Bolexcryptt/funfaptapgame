@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fupfun Tap Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SCREEN -->
+<div id="homeScreen" class="screen active">
+  <div class="home-box">
+    <h1>FUPFUN TAP GAME</h1>
+
+    <h3>Choose Theme</h3>
+    <div class="theme-container">
+      <div class="theme-card active" data-bg="theme1.png">
+        <img src="theme1.png">
+        <p>Theme 1</p>
+      </div>
+
+      <div class="theme-card" data-bg="theme2.png">
+        <img src="theme2.png">
+        <p>Theme 2</p>
+      </div>
+
+      <div class="theme-card" data-bg="theme3.png">
+        <img src="theme3.png">
+        <p>Theme 3</p>
+      </div>
+    </div>
+
+    <h3>Select Difficulty</h3>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <br><br>
+    <button id="startBtn">Start Game</button>
+  </div>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="gameScreen" class="screen">
+  <div class="top-bar">
+    Score: <span id="score">0</span>
+    <div class="lives-container">
+      <span>Lives:</span>
+      <div id="livesDisplay"></div>
+    </div>
+  </div>
+  <div id="gameArea"></div>
+</div>
+
+<!-- GAME OVER SCREEN -->
+<div id="gameOverScreen" class="screen">
+  <div class="home-box">
+    <h2>Game Over</h2>
+    <p>Your Score: <span id="finalScore">0</span></p>
+    <button id="restartBtn">Play Again</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
